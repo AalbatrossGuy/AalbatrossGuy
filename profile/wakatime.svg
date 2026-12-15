@@ -135,11 +135,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >254 hrs 50 mins</text>
+      >255 hrs 34 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="35.49%">
+      <svg data-testid="lang-progress" width="35.33%">
         <rect
             height="8"
             
@@ -158,11 +158,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >90 hrs 56 mins</text>
+      >93 hrs 58 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="12.67%">
+      <svg data-testid="lang-progress" width="12.99%">
         <rect
             height="8"
             
@@ -181,11 +181,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >50 hrs 32 mins</text>
+      >50 hrs 51 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="7.04%">
+      <svg data-testid="lang-progress" width="7.03%">
         <rect
             height="8"
             
@@ -208,7 +208,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="6.8%">
+      <svg data-testid="lang-progress" width="6.75%">
         <rect
             height="8"
             
@@ -231,7 +231,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="6.57%">
+      <svg data-testid="lang-progress" width="6.52%">
         <rect
             height="8"
             
@@ -250,11 +250,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >37 hrs 46 mins</text>
+      >37 hrs 55 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="5.26%">
+      <svg data-testid="lang-progress" width="5.24%">
         <rect
             height="8"
             
@@ -277,7 +277,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="5.04%">
+      <svg data-testid="lang-progress" width="5%">
         <rect
             height="8"
             
@@ -300,7 +300,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="3.52%">
+      <svg data-testid="lang-progress" width="3.5%">
         <rect
             height="8"
             
@@ -319,11 +319,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >17 hrs 47 mins</text>
+      >18 hrs 45 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="2.48%">
+      <svg data-testid="lang-progress" width="2.59%">
         <rect
             height="8"
             
@@ -346,7 +346,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="2.16%">
+      <svg data-testid="lang-progress" width="2.14%">
         <rect
             height="8"
             
@@ -369,7 +369,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="2.1%">
+      <svg data-testid="lang-progress" width="2.09%">
         <rect
             height="8"
             
@@ -388,7 +388,7 @@
         class="stat"
         x="350"
         y="12.5"
-      >11 hrs 57 mins</text>
+      >12 hrs 9 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -549,7 +549,7 @@
         class="stat"
         x="350"
         y="12.5"
-      >4 hrs 16 mins</text>
+      >4 hrs 17 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
