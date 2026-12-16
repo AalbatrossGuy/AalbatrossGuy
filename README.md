@@ -15,7 +15,7 @@ Hi, My name is AalbatrossGuy
 <!-- <p style="font-size: 1px; font-family: Arial;">This is very small text.</p> -->
 <h2>Some Stuff About Me</h2>
 
-You may also know me as AG. I am 19 years old and am interested in making my career in software development and Cloud Computing. I have been programming since I was 13 and have learnt quite a few languages and tech stacks over the years and I'm proficient in most of them. I code because computer and programming are my first love and I have no intention of dropping it anytime. Currently working with a legal tech startup, [VyasLDM](https://vyasldm.com/). I generally spend my free time doing some hobby projects :/
+You may also know me as AG. I am 20 years old and am interested in making my career in software development and Cloud Computing. I have been programming since I was 13 and have learnt quite a few languages and tech stacks over the years and I'm proficient in most of them. I code because computer and programming are my first love and I have no intention of dropping it anytime. Currently working with a legal tech startup, [VyasLDM](https://vyasldm.com/). I generally spend my free time doing some hobby projects :/
 
 → I'm based in Asia. <br>
 → Learning since 2020. <br>
