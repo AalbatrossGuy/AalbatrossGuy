@@ -20,7 +20,7 @@ You may also know me as AG. I am 20 years old and am interested in making my car
 → I'm based in Asia. <br>
 → Learning since 2020. <br>
 → Freelancing since 2021. <br>
-→ I'm currently working on [Teddy](https://github.com/AalbatrossGuy/Teddy) & [SlimeDB](https://github.com/AalbatrossGuy/SlimeDB)<br>
+→ I'm currently working on [Meliodas](https://github.com/AalbatrossGuy/Meliodas), [Teddy](https://github.com/AalbatrossGuy/Teddy) & [SlimeDB](https://github.com/AalbatrossGuy/SlimeDB)<br>
 → I'm learning the French Language (B1) and learning about [Computer Networks](https://csc-knu.github.io/sys-prog/books/Andrew%20S.%20Tanenbaum%20-%20Computer%20Networks.pdf). <br>
 → Hit me up for any collaborative projects. <br>
 → Addicted to music and water. <br>
