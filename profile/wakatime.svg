@@ -181,7 +181,7 @@
         class="stat"
         x="350"
         y="12.5"
-      >64 hrs 51 mins</text>
+      >64 hrs 52 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -664,7 +664,7 @@
         class="stat"
         x="350"
         y="12.5"
-      >1 hr 44 mins</text>
+      >1 hr 45 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
